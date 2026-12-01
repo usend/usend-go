@@ -43,6 +43,7 @@ type Domain struct {
 	Region           string         `json:"region"`
 	OpenTracking     bool           `json:"open_tracking"`
 	ClickTracking    bool           `json:"click_tracking"`
+	LocationTracking bool           `json:"location_tracking"`
 	ReceivingEnabled bool           `json:"receiving_enabled"`
 	ReceivingMode    string         `json:"receiving_mode,omitempty"` // "all" (catch-all) or "inboxes"
 	CustomReturnPath string         `json:"custom_return_path"`
@@ -62,6 +63,7 @@ type CreateDomainParams struct {
 type UpdateDomainParams struct {
 	OpenTracking     *bool   `json:"open_tracking,omitempty"`
 	ClickTracking    *bool   `json:"click_tracking,omitempty"`
+	LocationTracking *bool   `json:"location_tracking,omitempty"`
 	ReceivingEnabled *bool   `json:"receiving_enabled,omitempty"`
 	ReceivingMode    *string `json:"receiving_mode,omitempty"` // "all" or "inboxes"
 	CustomReturnPath *string `json:"custom_return_path,omitempty"`
